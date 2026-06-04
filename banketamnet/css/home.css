@@ -1,0 +1,14 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#slider img {
+    width: 400px;
+    height: 350px;
+}
+button{
+    width: 58px;
+    height: 58px;
+}
